@@ -2,3 +2,10 @@
 __pycache__/
 tensorflow-deep-learning/
 TensorFlow Developer Certificate in 2023: Zero to Mastery/
+.DS_Store
+*.h5
+*.zip
+
+# Larger than the 100 MB GitHub allows
+Natural_Language_Processing_Specialization/4_Natural_Language_Processing_with_Attention_Models/Week_4/chatbot_model1.pkl.gz
+Natural_Language_Processing_Specialization/4_Natural_Language_Processing_with_Attention_Models/Week_4/data/data.json
