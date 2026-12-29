@@ -1,0 +1,10 @@
+.DS_Store
+*/.DS_Store
+
+.venv
+.ipynb_checkpoints
+.ipynb_checkpoints/
+
+# Dataset the notebooks download themselves
+video_notebooks/pizza_steak/
+video_notebooks/temp/

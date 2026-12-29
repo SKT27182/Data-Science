@@ -1,0 +1,2 @@
+# These files are small enough to store directly, without Git LFS
+*.h5 !filter !diff !merge -text
